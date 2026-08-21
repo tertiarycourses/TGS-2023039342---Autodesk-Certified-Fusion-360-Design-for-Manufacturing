@@ -67,3 +67,13 @@ The published checklist requests a practice-exam slide. It is intentionally omit
 - LG and LP exist as DOCX and PDF; the LG also has a Markdown mirror.
 - `.env`, `assessment/`, `reference/`, build, QA, and archive paths are Git-ignored.
 - Answer keys are excluded from the LMS and public GitHub release plan.
+
+## Release verification — PASS
+
+- Google Drive root: `11XKH12UJ8JmMwgNNqVr7OLwEZT9tdp1I`.
+- Drive `Activities` retains its established folder ID and now contains ten live lab subfolders with 34 live `.f3d` files.
+- Both v4.0 question papers have direct `anyoneWithLink` reader permissions and serve the DOCX anonymously.
+- Both v4.0 answer keys have zero `anyone` permissions; anonymous download attempts return an access page rather than the DOCX.
+- LMS-TMS readback serves the current v12.0 deck/PDF, current LG/LP PDFs, current v4.0 question papers, and the established Activities folder.
+- Secure before/after verification confirms all non-target LMS fields and nested assessment records are unchanged.
+- GitHub courseware content commit `7ab3c894a93873b412ec92c6db5c2c30ed4385a4` contains 34 `.f3d` files and no assessment, reference, build, QA-source, archive, `.env`, or answer-key paths.
