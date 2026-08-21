@@ -1,0 +1,5 @@
+ID,Type,Requirement or assumption,Target,Evidence method,Owner,Status
+R01,Requirement,Primary form precedes detail,Pass,Fusion evidence + checklist,Learner,Open
+R02,Requirement,References are stable,Pass,Fusion evidence + checklist,Learner,Open
+R03,Requirement,Repeated geometry uses pattern/mirror,Pass,Fusion evidence + checklist,Learner,Open
+R04,Requirement,Section and change checks pass,Pass,Fusion evidence + checklist,Learner,Open

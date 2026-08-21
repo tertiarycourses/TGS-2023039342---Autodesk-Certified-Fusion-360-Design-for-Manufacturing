@@ -1,0 +1,5 @@
+ID,Type,Requirement or assumption,Target,Evidence method,Owner,Status
+R01,Requirement,Physical material and appearance are distinguished,Pass,Fusion evidence + checklist,Learner,Open
+R02,Requirement,Mass is read from the current model,Pass,Fusion evidence + checklist,Learner,Open
+R03,Requirement,Lighting reveals form,Pass,Fusion evidence + checklist,Learner,Open
+R04,Requirement,JPEG renders are labelled as concept visuals,Pass,Fusion evidence + checklist,Learner,Open

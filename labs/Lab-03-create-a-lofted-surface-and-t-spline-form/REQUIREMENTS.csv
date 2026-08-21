@@ -1,0 +1,5 @@
+ID,Type,Requirement or assumption,Target,Evidence method,Owner,Status
+R01,Requirement,Sections and rails are intentional,Pass,Fusion evidence + checklist,Learner,Open
+R02,Requirement,Topology is sparse and symmetric,Pass,Fusion evidence + checklist,Learner,Open
+R03,Requirement,No self-intersection is present,Pass,Fusion evidence + checklist,Learner,Open
+R04,Requirement,Finished geometry converts cleanly,Pass,Fusion evidence + checklist,Learner,Open

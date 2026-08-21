@@ -1,62 +1,16 @@
-# Autodesk Certified Fusion 360 Design for Manufacturing - Lab Index
+# Labs — Product Design with Fusion 360
 
-All labs run in Autodesk Fusion. Use the training account, license, and project workspace provided by your instructor.
+Course: TGS-2021005540
 
----
+Each lab is self-contained and includes detailed instructions, Fusion/JPEG assets, editable worksheets, a printable checklist, a preview JPEG, and a sample design-review presentation.
 
-## Domain 1 - Fusion setup and manufacturing design intent
-
-| # | Lab | Fusion workspace | Focus |
-|---|-----|------------------|-------|
-| 1 | [Set Up Fusion Projects, Units, Parameters, and Design Intent](lab-01-project-setup-parameters.md) | Data panel, Design workspace | Project setup, units, parameters, naming |
-| 2 | [Create Fully Constrained Manufacturing Sketches](lab-02-constrained-sketches.md) | Sketch | Constraints, dimensions, symmetry, design intent |
-
-## Domain 2 - Parametric solid modeling for manufacturability
-
-| # | Lab | Fusion workspace | Focus |
-|---|-----|------------------|-------|
-| 3 | [Model a Parametric Mounting Bracket](lab-03-parametric-mounting-bracket.md) | Solid | Extrude, holes, fillets, patterns, parameters |
-| 4 | [Design a Machined Housing with Holes, Fillets, Shells, and Draft](lab-04-machined-housing-features.md) | Solid | Shell, draft, hole features, manufacturability |
-
-## Domain 3 - Assemblies, joints, and design validation
-
-| # | Lab | Fusion workspace | Focus |
-|---|-----|------------------|-------|
-| 5 | [Build an Assembly with Components, Joints, Interference Checks, and Motion](lab-05-assemblies-joints-motion.md) | Assembly | Components, joints, motion, interference |
-
-## Domain 4 - Drawings, GD&T, exploded views, and communication
-
-| # | Lab | Fusion workspace | Focus |
-|---|-----|------------------|-------|
-| 6 | [Create Manufacturing Drawings with Dimensions, Tolerances, and GD&T](lab-06-drawings-gdt.md) | Drawing | Views, dimensions, tolerances, GD&T |
-| 7 | [Produce Exploded Views, Animations, Renders, and BOM Review](lab-07-exploded-views-animation-bom.md) | Animation, Drawing, Render | Exploded views, animation, BOM, presentation |
-
-## Domain 5 - CAM setup and certification review
-
-| # | Lab | Fusion workspace | Focus |
-|---|-----|------------------|-------|
-| 8 | [Prepare CAM Toolpaths, Setup Sheets, and Certification-Style Design Review](lab-08-cam-setup-certification-review.md) | Manufacture | Setup, stock, toolpaths, setup sheet, review |
-
----
-
-## Suggested schedule
-
-| Time | Activity |
-|------|----------|
-| Day 1 | Labs 1-2 |
-| Day 2 | Labs 3-4 |
-| Day 3 | Labs 5-6 |
-| Day 4 | Labs 7-8 and certification review |
-
----
-
-## Submission checklist
-
-For each lab, save the Fusion file using this pattern:
-
-```text
-TGS2023039342_Lab##_YourInitials.f3d
-```
-
-Export PDFs for drawing and setup-sheet labs where instructed.
-
+- [Lab 01 — Tour the Fusion Interface and Establish a Controlled Project](Lab-01-tour-the-fusion-interface-and-establish-a-controlled-project/README.md)
+- [Lab 02 — Build a Fully Constrained Parametric Part](Lab-02-build-a-fully-constrained-parametric-part/README.md)
+- [Lab 03 — Create a Lofted Surface and T-Spline Form](Lab-03-create-a-lofted-surface-and-t-spline-form/README.md)
+- [Lab 04 — Create a Robust Solid Model from Sketches](Lab-04-create-a-robust-solid-model-from-sketches/README.md)
+- [Lab 05 — Build a Bottom-Up Component Assembly](Lab-05-build-a-bottom-up-component-assembly/README.md)
+- [Lab 06 — Create a Top-Down Mechanism, Motion Study, and Exploded View](Lab-06-create-a-top-down-mechanism-motion-study-and-exploded-view/README.md)
+- [Lab 07 — Assign Materials and Produce Product Renders](Lab-07-assign-materials-and-produce-product-renders/README.md)
+- [Lab 08 — Animate an Assembly and Export an Evidence Story](Lab-08-animate-an-assembly-and-export-an-evidence-story/README.md)
+- [Lab 09 — Create a Controlled Part and Assembly Drawing Pack](Lab-09-create-a-controlled-part-and-assembly-drawing-pack/README.md)
+- [Lab 10 — Run a Static Stress Study and Complete a Design Review](Lab-10-run-a-static-stress-study-and-complete-a-design-review/README.md)

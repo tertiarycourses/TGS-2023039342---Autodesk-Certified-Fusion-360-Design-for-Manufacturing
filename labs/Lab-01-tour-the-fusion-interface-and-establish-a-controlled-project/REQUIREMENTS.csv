@@ -1,0 +1,5 @@
+ID,Type,Requirement or assumption,Target,Evidence method,Owner,Status
+R01,Requirement,Project and design names are meaningful,Pass,Fusion evidence + checklist,Learner,Open
+R02,Requirement,Browser and timeline are visible,Pass,Fusion evidence + checklist,Learner,Open
+R03,Requirement,Units and origin are confirmed,Pass,Fusion evidence + checklist,Learner,Open
+R04,Requirement,Named version is saved,Pass,Fusion evidence + checklist,Learner,Open

@@ -1,0 +1,5 @@
+ID,Type,Requirement or assumption,Target,Evidence method,Owner,Status
+R01,Requirement,Animation has a stated purpose,Pass,Fusion evidence + checklist,Learner,Open
+R02,Requirement,Transforms follow assembly axes,Pass,Fusion evidence + checklist,Learner,Open
+R03,Requirement,Critical states pause,Pass,Fusion evidence + checklist,Learner,Open
+R04,Requirement,Key frames support a verified finding,Pass,Fusion evidence + checklist,Learner,Open

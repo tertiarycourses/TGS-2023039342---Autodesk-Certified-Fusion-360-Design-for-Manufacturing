@@ -1,0 +1,5 @@
+ID,Type,Requirement or assumption,Target,Evidence method,Owner,Status
+R01,Requirement,Views are sufficient and readable,Pass,Fusion evidence + checklist,Learner,Open
+R02,Requirement,Dimensions derive from function,Pass,Fusion evidence + checklist,Learner,Open
+R03,Requirement,Datums and GD&T are inspectable,Pass,Fusion evidence + checklist,Learner,Open
+R04,Requirement,Parts list matches the assembly,Pass,Fusion evidence + checklist,Learner,Open

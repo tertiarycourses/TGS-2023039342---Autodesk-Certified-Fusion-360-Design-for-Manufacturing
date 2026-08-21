@@ -1,72 +1,40 @@
-# TGS-2023039342 - Autodesk Certified Fusion 360 Design for Manufacturing
+# Product Design with Fusion 360
 
-> **Course:** WSQ - Autodesk Certified Fusion 360 Design for Manufacturing  
-> **Course Code:** TGS-2023039342  
-> **Register here:** https://www.tertiarycourses.com.sg/wsq-autodesk-certified-fusion-360-design-for-manufacturing.html
+WSQ courseware for **Product Design with Fusion 360** (TGS-2021005540).
 
-These are the official hands-on lab exercises for the WSQ Autodesk Certified Fusion 360 Design for Manufacturing course delivered by [**Tertiary Infotech Academy Pte Ltd**](https://www.tertiarycourses.com.sg/).
+[Course registration](https://www.tertiarycourses.com.sg/wsq-product-design-with-fusion-360.html)
 
-A complete set of **8 step-by-step labs** aligned to Fusion 360 design-for-manufacturing skills: project setup, constrained sketches, parametric solid modeling, assemblies and joints, manufacturing-aware part design, drawings, GD&T, exploded views, animations, CAM setup, and certification-style design review.
+## Package
 
----
+- Two-day, 16-hour highly visual trainer deck with editable native PowerPoint charts.
+- Current trainer deck: `courseware/Product Design with Fusion 360-v12.0.pptx` and matching PDF.
+- Detailed Learner Guide with click-by-click Fusion procedures.
+- Two-day Lesson Plan with current deck slide references.
+- 10 self-contained lab folders, each with Fusion/JPEG assets, instructions, checklists, worksheets, and sample PPT/PDF evidence review.
+- Confidential WA and PP papers are distributed separately and are not included in this public repository.
 
-## Courseware
+## Learning journey
 
-| Artifact | File |
-|----------|------|
-| **Learner Guide (Markdown)** | [LG-Autodesk-Certified-Fusion-360-Design-for-Manufacturing.md](LG-Autodesk-Certified-Fusion-360-Design-for-Manufacturing.md) |
-| **Lab index** | [labs/README.md](labs/README.md) |
-| **Tools and prerequisites** | [labs/tools.md](labs/tools.md) |
+1. Navigate the Fusion workspace and control project evidence.
+2. Create robust sketches, curves, surfaces, forms, and solids.
+3. Build components, joints, motion, and exploded views.
+4. Apply materials and produce decision-ready renders and animation.
+5. Create controlled part and assembly drawings with GD&T.
+6. Review geometry and static-stress evidence before recommending an improvement.
 
----
+## Labs
 
-## How to use
+- Lab 01: Tour the Fusion Interface and Establish a Controlled Project
+- Lab 02: Build a Fully Constrained Parametric Part
+- Lab 03: Create a Lofted Surface and T-Spline Form
+- Lab 04: Create a Robust Solid Model from Sketches
+- Lab 05: Build a Bottom-Up Component Assembly
+- Lab 06: Create a Top-Down Mechanism, Motion Study, and Exploded View
+- Lab 07: Assign Materials and Produce Product Renders
+- Lab 08: Animate an Assembly and Export an Evidence Story
+- Lab 09: Create a Controlled Part and Assembly Drawing Pack
+- Lab 10: Run a Static Stress Study and Complete a Design Review
 
-1. Install Autodesk Fusion or sign in to the browser/cloud version if provided by your instructor.
-2. Create a training project named `TGS-2023039342 Fusion Manufacturing`.
-3. Pick a lab from the catalogue below and follow the steps in order.
-4. Save each completed design file with your initials.
-5. Use the consolidated [learner guide](LG-Autodesk-Certified-Fusion-360-Design-for-Manufacturing.md) when you want the full course lab flow in one file.
+## Attribution
 
----
-
-## Lab catalogue
-
-### Domain 1 - Fusion setup and manufacturing design intent
-- [Lab 1 - Set Up Fusion Projects, Units, Parameters, and Design Intent](labs/lab-01-project-setup-parameters.md)
-- [Lab 2 - Create Fully Constrained Manufacturing Sketches](labs/lab-02-constrained-sketches.md)
-
-### Domain 2 - Parametric solid modeling for manufacturability
-- [Lab 3 - Model a Parametric Mounting Bracket](labs/lab-03-parametric-mounting-bracket.md)
-- [Lab 4 - Design a Machined Housing with Holes, Fillets, Shells, and Draft](labs/lab-04-machined-housing-features.md)
-
-### Domain 3 - Assemblies, joints, and design validation
-- [Lab 5 - Build an Assembly with Components, Joints, Interference Checks, and Motion](labs/lab-05-assemblies-joints-motion.md)
-
-### Domain 4 - Drawings, GD&T, exploded views, and communication
-- [Lab 6 - Create Manufacturing Drawings with Dimensions, Tolerances, and GD&T](labs/lab-06-drawings-gdt.md)
-- [Lab 7 - Produce Exploded Views, Animations, Renders, and BOM Review](labs/lab-07-exploded-views-animation-bom.md)
-
-### Domain 5 - CAM setup and certification review
-- [Lab 8 - Prepare CAM Toolpaths, Setup Sheets, and Certification-Style Design Review](labs/lab-08-cam-setup-certification-review.md)
-
----
-
-## Reference
-
-- [Autodesk Fusion 360 Design for Manufacturing certification prep](https://www.autodesk.com/learn/ondemand/course/fusion360-design-for-manufacturing-cert-prep)
-- [Course registration page](https://www.tertiarycourses.com.sg/wsq-autodesk-certified-fusion-360-design-for-manufacturing.html)
-- [Autodesk Fusion documentation](https://help.autodesk.com/view/fusion360/ENU/)
-- [Autodesk Fusion learning resources](https://www.autodesk.com/learn)
-
----
-
-## Free tools used
-
-The labs use Autodesk Fusion. Optional helper tools:
-
-- **Autodesk Fusion** - CAD/CAM/CAE design environment.
-- **Autodesk Viewer** - optional browser-based model review.
-- **PDF viewer** - review exported drawings and setup sheets.
-- **Spreadsheet or text editor** - optional tolerance stack and design notes.
-
+© 2026 Tertiary Infotech Academy Pte Ltd. Course registration and official delivery information: https://www.tertiarycourses.com.sg/wsq-product-design-with-fusion-360.html

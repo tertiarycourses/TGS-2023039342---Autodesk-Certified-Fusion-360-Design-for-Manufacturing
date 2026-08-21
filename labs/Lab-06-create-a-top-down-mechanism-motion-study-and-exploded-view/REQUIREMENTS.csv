@@ -1,0 +1,5 @@
+ID,Type,Requirement or assumption,Target,Evidence method,Owner,Status
+R01,Requirement,Master geometry owns shared interfaces,Pass,Fusion evidence + checklist,Learner,Open
+R02,Requirement,Cross-component references are controlled,Pass,Fusion evidence + checklist,Learner,Open
+R03,Requirement,Motion is plausible,Pass,Fusion evidence + checklist,Learner,Open
+R04,Requirement,Exploded sequence follows access,Pass,Fusion evidence + checklist,Learner,Open

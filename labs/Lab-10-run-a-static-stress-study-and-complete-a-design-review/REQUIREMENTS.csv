@@ -1,0 +1,5 @@
+ID,Type,Requirement or assumption,Target,Evidence method,Owner,Status
+R01,Requirement,Study question and acceptance criteria are explicit,Pass,Fusion evidence + checklist,Learner,Open
+R02,Requirement,Loads and constraints are defensible,Pass,Fusion evidence + checklist,Learner,Open
+R03,Requirement,Mesh sensitivity is checked,Pass,Fusion evidence + checklist,Learner,Open
+R04,Requirement,Recommendation separates evidence and assumptions,Pass,Fusion evidence + checklist,Learner,Open
